@@ -18,13 +18,13 @@ For this you will need the latest version of Arduino and Processing.
 Before you can run the Piccolo code, you will need a couple of libraries for Processing and Arduino.
 
 Control p5 for Processing > 
-[http://www.sojamo.de/libraries/controlP5/download/controlP5-2.0.4.zip]
+http://www.sojamo.de/libraries/controlP5/download/controlP5-2.0.4.zip
 
-Geoometrive for Processing > [http://www.ricardmarxer.com/geomerative/geomerative.zip]
+Geoometrive for Processing > http://www.ricardmarxer.com/geomerative/geomerative.zip
 
 
 PiccoloLib library for Arduino > [PiccoloLib_v0.1](http://piccolo.cc/downloads/PiccoloLib_v0.1.zip)
-[https://github.com/DiatomStudio/Piccolo/tree/master/PiccoloLib]
+https://github.com/DiatomStudio/Piccolo/tree/master/PiccoloLib
 
 Have a look at PiccoloLib/examples.  'USBTether' is preloaded on the Piccolo pcb, however the ‘Simple’ example will start to show you how the library works.
 
@@ -34,12 +34,12 @@ Have a look at PiccoloLib/examples.  'USBTether' is preloaded on the Piccolo pcb
 Controllo is a Processing sketch that provides a simple control interface for Piccolo over serial.
 
 Controllo source > [controllo13.zip](http://piccolo.cc/downloads/controllo13.zip)
-[https://github.com/DiatomStudio/Piccolo/tree/master/Controllo]
+https://github.com/DiatomStudio/Piccolo/tree/master/Controllo
 
 Alternately, you can download the compiled versions here >
-Windows - [http://piccolo.cc/downloads/controllo13.windows32.zip]
-Mac - [http://piccolo.cc/downloads/controllo13.macosx.zip]
-Linux - [http://piccolo.cc/downloads/controllo13.linux64.zip] or [http://piccolo.cc/downloads/controllo13.linux32.zip]
+Windows - http://piccolo.cc/downloads/controllo13.windows32.zip
+Mac - http://piccolo.cc/downloads/controllo13.macosx.zip
+Linux - http://piccolo.cc/downloads/controllo13.linux64.zip or http://piccolo.cc/downloads/controllo13.linux32.zip
 
 You can now send several generative examples straight from Controllo.  You can also open your own SVG to send.
 
