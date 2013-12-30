@@ -19,7 +19,7 @@ Before you can run the Piccolo code, you will need a couple of libraries for Pro
 
 Control p5 for Processing > 
 [http://www.sojamo.de/libraries/controlP5/download/controlP5-2.0.4.zip]
-Geometrive for Processing > [http://www.ricardmarxer.com/geomerative/geomerative.zip]
+Geoometrive for Processing > [http://www.ricardmarxer.com/geomerative/geomerative.zip]
 
 
 PiccoloLib library for Arduino > [PiccoloLib_v0.1](http://piccolo.cc/downloads/PiccoloLib_v0.1.zip)
