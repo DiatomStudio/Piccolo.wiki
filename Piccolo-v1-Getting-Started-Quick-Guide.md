@@ -1,4 +1,3 @@
-
 ### Step 1 - Assemble
 
 [Download the assembly instructions here](http://piccolo.cc/downloads/telaio_v7_Instructions.pdf)
