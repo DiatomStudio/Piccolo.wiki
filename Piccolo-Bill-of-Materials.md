@@ -1,5 +1,4 @@
 
-
 # Piccolo v1 #
 
 ### Laser Cutting ###
@@ -15,6 +14,21 @@ Some laser cutting service providers and sample prices ex. shipping.  If not usi
 | Ponoko USA | [Piccolo v1 parts]()                             | 48.03 |
 | Ponoko USA | [Piccolo v1 pcb substitute part]()               |  2.87 |
 
+### Hardware ###
+
+| Part       | #   | Sources and Notes | Cost Each (USD) | Cost Total (USD) |
+| ---------- | --- | ----------------- | --------------- | ---------------- |
+| Corona DS-929MG digital servo | 3 | [Hobby King](http://www.hobbyking.com/hobbyking/store/__10345__Corona_929MG_Metal_Gear_Servo_2_2kg_12_5g_0_10sec.html) | 5.16 | 15.48 |
+|  |  |  |  |  |
+| M3 10mm low profile cap screws | 8 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8723-SSCL-M3-10-A2.html) (min order 100pcs) | 0.05 | 0.40 |
+| M3 16mm low profile cap screws | 3 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8726-SSCL-M3-16-A2.html) (min order 100pcs) | 0.05 | 0.15 |
+| M3 10mm cap screws             | 2 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/3819-SSCF-M3-10-A2.html) (min order 100pcs)      | 0.05 | 0.10 |
+| M3 22mm cap screws             | 4 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/2803-SSC-M3-22-A2.html) (min order 100pcs)      | 0.08 | 0.32 |
+| M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/2054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
+|  |  |  |  |  |
+| USB microB Cable | 1 | [Amazon](http://www.amazon.co.uk/dp/B00BDBTGDC/) |  |  |
+| rubber band  | 1 |  |  |  |
+| cable ties   | 2 | optional |  |  |
 
 ### PCB ###
 
@@ -30,18 +44,11 @@ Some PCB fab service providers and sample prices ex. shipping.
 | ---------- | ---------------------------------------- | ----- | ----- |
 | [Seeed Studio PCB Fusion](http://www.seeedstudio.com/service/index.php?r=site/pcbService) | min order 5 boards | 6.18 | 30.90 |
 | [ITEAD Studio](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418006.html) | min order 10 boards | 3.50 | 35.00 |
-### Hardware ###
 
-| Part       | #   | Sources and Notes | Cost Each (USD) | Cost Total (USD) |
+#### PCB Components ####
+
+| Part       | #   | Sources | Cost Each (USD) | Cost Total (USD) |
 | ---------- | --- | ----------------- | --------------- | ---------------- |
-| Corona DS-929MG digital servo | 3 | [Hobby King](http://www.hobbyking.com/hobbyking/store/__10345__Corona_929MG_Metal_Gear_Servo_2_2kg_12_5g_0_10sec.html) | 5.16 | 15.48 |
-|  |  |  |  |  |
-| M3 10mm low profile cap screws | 8 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8723-SSCL-M3-10-A2.html) (min order 100pcs) | 0.05 | 0.40 |
-| M3 16mm low profile cap screws | 3 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8726-SSCL-M3-16-A2.html) (min order 100pcs) | 0.05 | 0.15 |
-| M3 10mm cap screws             | 2 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/3819-SSCF-M3-10-A2.html) (min order 100pcs)      | 0.05 | 0.10 |
-| M3 22mm cap screws             | 4 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/2803-SSC-M3-22-A2.html) (min order 100pcs)      | 0.08 | 0.32 |
-| M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/2054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
-|  |  |  |  |  |
 | Pro Micro 5v              | 1 | [Sparkfun](https://www.sparkfun.com/products/11098) | 19.95 | 19.95 |
 | Thumbwheel pot 10k linear | 1 | [Sparkfun](https://www.sparkfun.com/products/11173) | 0.95 | 0.95 |
 | R/A 2x08 female header    | 1 | [Digikey](http://www.digikey.com/product-detail/en/PPTC082LJBN-RC/S5522-ND/775980) | 1.59 | 1.59 |
@@ -49,7 +56,3 @@ Some PCB fab service providers and sample prices ex. shipping.
 | 330µF capacitors          | 3 | [Digikey](http://www.digikey.com/product-detail/en/ECE-A0JKS331/P959-ND/160539) | 0.41 | 1.23 |
 | 1x03 servo headers        | 3 | [Digikey](http://www.digikey.com/product-detail/en/PRPC003SAAN-RC/S1011EC-03-ND/2775251)  | 0.16 | 0.48 |
 | JST PH 2pos R/A connector | 1 | [Digikey](http://www.digikey.com/product-detail/en/S2B-PH-K-SLFSN/455-1719-ND/926626) | 0.16 | 0.16 |
-|  |  |  |  |  |
-| USB microB Cable | 1 | [Amazon](http://www.amazon.co.uk/dp/B00BDBTGDC/) |  |  |
-| rubber band  | 1 |  |  |  |
-| cable ties   | 2 | optional |  |  |
