@@ -1,13 +1,12 @@
-
 # Piccolo v1 #
 
 ### Laser Cutting ###
 
 There are lots of things to consider when laser cutting your Piccolo!  Please have a look at the [Laser Cutting and Materials Guide]()
 
-Piccolo v1 cutting pattern: [piccolo_v1_parts.eps](../raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts.eps)
+Piccolo v1 cutting pattern: [piccolo_v1_parts.eps](../raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts.eps) ![CC-NC-SA 4.0][license]
 
-Some laser cutting service providers and sample prices ex. shipping.  If not using the Piccolo pcb, a laser-cut substitute part can be used.
+Some laser cutting services and sample prices ex. shipping.  If not using the Piccolo PCB, a laser-cut substitute part can be used.
 
 | Provider   | Notes                                       | Cost (USD) |
 | ---------- | ------------------------------------------------ | ----- |
@@ -32,18 +31,17 @@ Some laser cutting service providers and sample prices ex. shipping.  If not usi
 
 ### PCB ###
 
-Piccolo v1 pcb gerber files: [Piccolo_pcb_v0.9.1_gerbers.zip](../raw/master/Piccolo_Hardware/Piccolo_pcb_v0.9/Piccolo_pcb_v0.9.1_gerbers.zip)
+Piccolo v1 pcb gerber files: [Piccolo_pcb_v0.9.1_gerbers.zip](../raw/master/Piccolo_Hardware/Piccolo_pcb_v0.9/Piccolo_pcb_v0.9.1_gerbers.zip) ![CC-NC-SA 4.0][license]
 
-* 1.6mm PCB, HASL finish
-* PCB dimensions: 91mm x 64mm, with internal cut-out
-* Cosmetics: red soldermask with white silk screen both sides, 
+1.6mm PCB, 91mm x 64mm, with internal cut-out, silk screen both sides.
 
 Some PCB fab service providers and sample prices ex. shipping.
 
-| Provider   | Notes               | Cost Each (USD) | Cost Total (USD) | 
-| ---------- | ---------------------------------------- | ----- | ----- |
-| [Seeed Studio PCB Fusion](http://www.seeedstudio.com/service/index.php?r=site/pcbService) | min order 5 boards | 6.18 | 30.90 |
-| [ITEAD Studio](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418006.html) | min order 10 boards | 3.50 | 35.00 |
+| Provider   | Notes               | Cost Each Board (USD) | Cost Total (USD) | 
+| ---------- | ------------------- | --------------------- | ---------------- |
+| [Seeed Studio PCB Fusion](http://www.seeedstudio.com/service/index.php?r=site/pcbService)| Min order of 5 boards, cost for 5 red boards | 6.18 | 30.90 |
+| | Cost for 10 red boards | 3.49 | 34.90 |
+| [ITEAD Studio](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418006.html) | Multiples of 10 boards, cost for 10 red boards | 3.50 | 35.00 |
 
 #### PCB Components ####
 
@@ -56,3 +54,6 @@ Some PCB fab service providers and sample prices ex. shipping.
 | 330µF capacitors          | 3 | [Digikey](http://www.digikey.com/product-detail/en/ECE-A0JKS331/P959-ND/160539) | 0.41 | 1.23 |
 | 1x03 servo headers        | 3 | [Digikey](http://www.digikey.com/product-detail/en/PRPC003SAAN-RC/S1011EC-03-ND/2775251)  | 0.16 | 0.48 |
 | JST PH 2pos R/A connector | 1 | [Digikey](http://www.digikey.com/product-detail/en/S2B-PH-K-SLFSN/455-1719-ND/926626) | 0.16 | 0.16 |
+
+
+[license]: http://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png "This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
