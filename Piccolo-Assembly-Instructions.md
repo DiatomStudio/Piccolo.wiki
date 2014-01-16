@@ -121,7 +121,7 @@ After attaching the boards together, clip the tops off the header pins.  Using r
 
 ![leveling capacitors](http://www.piccolo.cc/images/piccolo_v1_assembly/pcb_assembly3.jpg)
 
-The capacitors fit just under 6mm, and so need to be flush and level with the board.  To do this, attach the female GPIO header, and then place the capacitors (checking the polarity), holding these down flush underneath the board and folding out the pins to hold them in place for soldering.
+The capacitors fit just under 6mm, and so need to be flush and level with the board.  To do this, attach the female GPIO header, and then place the capacitors (checking the polarity), holding these down flush underneath the board and folding out the pins to hold them in place for soldering.  The rest of the components are straightforward to solder.
 
 ![finished pcb](http://www.piccolo.cc/images/piccolo_v1_assembly/pcb_assembly4.jpg)
 
@@ -131,11 +131,11 @@ The assembled PCB.  Viola!
 
 #Wiring without the Piccolo PCB#
 
-Alternatively to using the Piccolo PCB, a laser-cut replacement part can be used in the assembly (this is included in the Piccolo cutting pattern) and Piccolo can be wired up to an Arduino UNO or similar with a breadboard a few components.
+Alternatively to using the Piccolo PCB, a laser-cut replacement part can be used in the assembly (this is included in the Piccolo cutting pattern) and Piccolo can be wired up to an Arduino UNO or similar with a breadboard and a few components.
 
 ![using laser-cut part in place of pcb](http://www.piccolo.cc/images/piccolo_v1_assembly/breadboard2.jpg)
 
-The push buttons are useful but optional, however using the potentiometer is highly recommended.  The capacitor helps to reduce jitter and should be suitably large (16V, 330uF or bigger).
+The push buttons are useful but optional, however using the potentiometer is highly recommended as it is very useful for setting the Z-position relative to the tool)  The capacitor helps to reduce jitter and should be suitably large (16V, 330uF or bigger).
 
 ![wiring diagram](http://www.piccolo.cc/images/piccolo_v1_assembly/breadboard_diagram.svg)
 
