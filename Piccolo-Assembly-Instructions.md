@@ -1,4 +1,3 @@
-
 - [Piccolo v1 Assembly](#piccolo-v1-assembly)
   0. [Before You Begin](#before-you-begin)
   1. [Z-Stage](#step-1)
@@ -136,7 +135,7 @@ Alternatively to using the Piccolo PCB, a laser-cut replacement part can be used
 
 ![using laser-cut part in place of pcb](http://www.piccolo.cc/images/piccolo_v1_assembly/breadboard2.jpg)
 
-The push buttons are useful but optional, however using the potentiometer is highly recommended.  The capacitor helps to reduce jitter and should suitably large (16V, 330uF or bigger).
+The push buttons are useful but optional, however using the potentiometer is highly recommended.  The capacitor helps to reduce jitter and should be suitably large (16V, 330uF or bigger).
 
 ![wiring diagram](http://www.piccolo.cc/images/piccolo_v1_assembly/breadboard_diagram.svg)
 
