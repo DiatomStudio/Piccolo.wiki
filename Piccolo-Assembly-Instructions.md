@@ -102,11 +102,11 @@
 2. Put a rubber band around the tabs in the sides of the pen-holder.
 3. Clip the pen-holder onto Piccolo's face.  **Done!**
 
-If you already have Arduino installed and can upload to the Pro Micro, you can test Piccolo right away.  Upload the [usbTether]() example sketch from PiccoloLib, attach a pen, set the draw height using the thumbwheel, and hold down the 'test' button to start drawing some circles!
+If you already have Arduino installed and can upload to the Pro Micro, you can test Piccolo right away.  Upload the [usbTether]()(link tba) example sketch from PiccoloLib, attach a pen, set the draw height using the thumbwheel, and hold down the 'test' button to start drawing some circles!
 
-To start playing with Piccolo, have a look at the [Getting Started]() page.
+To start playing with Piccolo, have a look at the [Getting Started]()(link tba) page.
 
-If anything seems wrong with Piccolo, take a look at the [Piccolo Help]() page.
+If anything seems wrong with Piccolo, take a look at the [Piccolo Help]()(link tba) page.
 
 ------------
 
