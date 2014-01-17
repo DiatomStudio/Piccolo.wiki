@@ -129,7 +129,7 @@ The capacitors fit just under 6mm, and so need to be flush and level with the bo
 
 ![finished pcb](http://www.piccolo.cc/images/piccolo_v1_assembly/pcb_assembly4.jpg)
 
-The assembled PCB.  Viola!
+The assembled PCB.  Violà!
 
 ------------
 
