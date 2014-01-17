@@ -1,14 +1,14 @@
 - [Piccolo v1 Assembly](#piccolo-v1-assembly)
-  0. [Before You Begin](#before-you-begin)
-  1. [Z-Stage](#step-1)
-  2. [Y-Stage1](#step-2)
-  3. [Y-Stage2](#step-3)
-  4. [X-Stage1](#step-4)
-  5. [X-Stage2](#step-5)
-  6. [X-Stage3](#step-6)
-  7. [Base 1](#step-7)
-  8. [Base 2](#step-8)
-  9. [Mount Pen Holder](#step-9)
+  - [Before You Begin](#before-you-begin)
+  - [Step 1: Z-Stage](#step-2)
+  - [Step 2: Y-Stage1](#step-3)
+  - [Step 3: Y-Stage2](#step-4)
+  - [Step 4: X-Stage1](#step-5)
+  - [Step 5: X-Stage2](#step-6)
+  - [Step 6: X-Stage3](#step-7)
+  - [Step 7: Base 1](#step-8)
+  - [Step 8: Base 2](#step-9)
+  - [Step 9: Mount Pen Holder](#step-10)
 - [Piccolo PCB v0.9 Assembly](#piccolo-pcb-v0.9-assembly)
 - [Wiring without the Piccolo PCB](#wiring-without-the-piccolo-pcb)
   - [Quick Pin Reference](#quick-pin-reference)
@@ -17,11 +17,15 @@
 
 ###Before You Begin###
 
-- Paper spacers
-- Tooth fit
-- Don't overtighten screws
-- Orientate mating edges to align draft, take note of label sides, gear direction
-- Why paper inserts, can double up
+**Remove any protective plastic/paper coating** - It is likely that your acrylic sheet will have a layer of protective plastic on it, so make sure you peel it off all the parts before you start assembling.  The MDF may also have been cut with a protective paper layer on one or both sides, so make sure you peel this off too.
+
+**When to use the paper spacers** - In order to get a good fit for its moving parts, Piccolo uses paper spacers to adjust its tolerances.  These are generally needed if the acrylic used is thicker or the same thickness as the MDF, if the Arcylic is thinner then the spacers may not be needed. Take note of where these are in the assembly diagrams and see if the spacers are needed by checking the tightness of any moving parts.  If you are not sure, 1 layer of spacers is generally recommended.  Multiple layers can be used if need be.
+
+**Check how the tooth fits** - Part X3 or "the tooth" needs to be able to slide freely in [the slot in Y7](#step-3), which forms the Y-axis rail.  Depending on the kerf of the laser and the material thickness, this may be too tight - If it is then you should sand the tooth down on a sanding block until it fits just right.  We recommend sanding the tooth instead of the slot to help ensure an even amount of friction along the rail.
+
+**Don't over-tighten the screws** - Tighten them just enough to stay put.  Once you have finished putting Piccolo together and can check how everything is moving, and then go back and tighten (or loosen) the screws as need be.
+
+**Draft angle on the laser-cut edges** - Laser cutting leaves a slight angle on the edges of the cut, and so it can matter which way up you assemble the parts.  Take note of where the diagrams say "labels this side up" - when assembled correctly all the parts should be orientated so that the draft angle on mating edges is flipped.  When putting the gears on the servos, you can test how well the teeth fit in order to decide which way up to put the gear.
 
 ------------
 
@@ -70,7 +74,7 @@
 
 ![step 6 - X-stage3](http://www.piccolo.cc/images/piccolo_v1_assembly/step6.jpg)
 
-1. Attach the Y-stage by rotating the gear fully anti-clockwise and lining up the end of the Y-rail with the edge of the slot for X3.  There is a line etched on Y7 to help do this.
+1. Attach the Y-stage by rotating the gear fully anti-clockwise and lining up the end of the Y-rail with the edge of the slot for X3 ("the tooth").  There is a line etched on Y7 to help do this.
 2. Insert X3 and attach X4, and the X-gear.  As before, the servo key-hole shape should make a tight fit.
 3. Ensure that X1, X2 and X4 are tightly stacked, and fasten with the 16mm screw.
 
