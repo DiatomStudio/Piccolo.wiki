@@ -2,7 +2,7 @@
 
 ### Laser Cutting ###
 
-There are lots of things to consider when laser cutting your Piccolo!  Please have a look at the [Laser Cutting and Materials Guide]()
+There are lots of things to consider when laser cutting your Piccolo!  Please have a look at the [Piccolo Fabrication Guide]()
 
 Piccolo v1 cutting pattern: [piccolo_v1_parts.eps](../raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts.eps) ![CC-NC-SA 4.0][license]
 
