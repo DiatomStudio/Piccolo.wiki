@@ -15,6 +15,8 @@
 
 #Piccolo v1 Assembly#
 
+![Piccolo v1 Parts](http://farm3.staticflickr.com/2825/12051144606_031dbca09b_b.jpg)
+
 ###Before You Begin###
 
 **Remove any protective plastic/paper coating** - It is likely that your acrylic sheet will have a layer of protective plastic on it, so make sure you peel it off all the parts before you start assembling.  The MDF may also have been cut with a protective paper layer on one or both sides, so make sure you peel this off too.
