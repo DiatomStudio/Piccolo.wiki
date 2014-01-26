@@ -23,7 +23,7 @@ Why different tolerances for the MDF vs the acrylic parts?  On average we have f
 
 ![pcb outline](http://piccolo.cc/images/piccolo_pcb_outline_200.jpg)
 
-If not using a Piccolo PCB, you should use the pcb outline to cut a substitute part to use in its place as this holds piccolo together.
+If not using a Piccolo pcb, you should use the pcb outline to cut a substitute part to use in its place as this holds piccolo together.  The pcb outline is included in the cutting pattern.
 
 Use 1.5 or 2mm acrylic or similar for this.  Thicker material can be used if you use longer screws.
 
