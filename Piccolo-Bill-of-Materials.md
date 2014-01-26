@@ -10,8 +10,8 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 
 | Provider   | Notes                                       | Cost (USD) |
 | ---------- | ------------------------------------------------ | ----- |
-| Ponoko USA | [Piccolo v1 parts]()                             | 48.03 |
-| Ponoko USA | [Piccolo v1 pcb substitute part]()               |  2.87 |
+| Ponoko USA | [Piccolo v1 parts](http://www.ponoko.com/design-your-own/products/piccolo-v1-11160) | 48.03 |
+| Ponoko USA | [Piccolo v1 pcb substitute part](http://www.ponoko.com/design-your-own/products/piccolo-v1-pcb-substitute-11163) | 2.87 |
 
 ### Hardware ###
 
