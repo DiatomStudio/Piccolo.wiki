@@ -19,13 +19,21 @@ Whilst thicknesses in this range will work, it is important that the material th
 
 Why different tolerances for the MDF vs the acrylic parts?  On average we have found the acrylic sheets to be slightly thicker, so we've allowed for this in the design.
 
+###PCB Substitute Part###
+
+![pcb outline](http://piccolo.cc/images/piccolo_pcb_outline_200.jpg)
+
+If not using a Piccolo PCB, you should use the pcb outline to cut a substitute part to use in its place as this holds piccolo together.
+
+Use 1.5 or 2mm acrylic or similar for this.  Thicker material can be used if you use longer screws.
+
 ###Paper Spacers###
 In order to get a good fit for its moving parts, Piccolo uses paper spacers to adjust its tolerances.  The paper spacers are generally needed if the acrylic is thicker or the same thickness as the MDF, if the Acrylic is thinner then the spacers may not be needed.  Multiple layers can be used - the cutting pattern includes two sets of spacers.  We have found that thin card, around 160gsm, provides a good amount of flexibility in adjusting the fit without being too finicky to work with.  Thinner paper will also work fine, but more layers will be needed.
 
 ###Colours###
-We've used coloured gears and paper spacers to add flavour to our Piccolos.  One thing to note about using coloured and clear acrylic together is that your coloured material could be slightly thicker - this is bad and will cause your gears to catch!  Make sure the gear material is thinner than, or the same thickness as the surrounding parts.
+We've used coloured gears and paper spacers to add flavour to our Piccolos.  One thing to note about using coloured and clear acrylic together is that your coloured material could be slightly thicker - this is bad and will cause your gears to catch!  Make sure the gear material is thinner than, or the same thickness as, the surrounding parts.
 
-We don't recommend painting or dying your MDF or Hardboard parts, as this will also affect your tolerances and can create friction.  Rubbing a wood stain into your material can work though, and it is also possible to find coloured fibreboards (difficult however, to find in 3mm or 1/8in).  We have a made a few [Piccolos out of black MDF](http://www.flickr.com/photos/26287403@N06/10613156736/in/pool-1929303@N21) from [Ventech](http://ventech.com.au/pages/products.asp?PID=13) in Australia.
+We don't recommend painting or dying your MDF or hardboard parts, as this will also affect your tolerances and can create friction.  Rubbing a wood stain into your material can work however, and it is also possible to find coloured fibreboards (difficult however, to find in 3mm or 1/8in?).  We have a made a few [Piccolos out of black MDF](http://www.flickr.com/photos/26287403@N06/10613156736/in/pool-1929303@N21) from [Ventech](http://ventech.com.au/pages/products.asp?PID=13) in Australia.
 
 ##Laser Cutting##
 
