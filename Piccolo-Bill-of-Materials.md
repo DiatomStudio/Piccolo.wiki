@@ -25,9 +25,11 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 | M3 22mm cap screws             | 4 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/2803-SSC-M3-22-A2.html) (min order 100pcs)      | 0.08 | 0.32 |
 | M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/2054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
 |  |  |  |  |  |
-| USB microB Cable | 1 | [Amazon](http://www.amazon.co.uk/dp/B00BDBTGDC/) |  |  |
-| rubber band  | 1 |  |  |  |
-| cable ties   | 2 | optional |  |  |
+| USB microB Cable | 1 |              |  |  |
+| rubber band      | 1 |              |  |  |
+| cable ties       | 2 | optional     |  |  |
+| 2.5mm hex key    | 1 | for assembly |  |  |
+| 2mm hex key      | 1 | for assembly |  |  |
 
 ### PCB ###
 
