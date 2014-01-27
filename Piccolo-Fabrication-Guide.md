@@ -49,4 +49,28 @@ All parts in the cutting pattern are tabbed into panels for each material, and t
 
 ##Adjusting the Cutting Pattern##
 
-*tba*
+If you would like to make changes to the cutting pattern, we suggest you download the untabbed version:
+
+[piccolo_v1_cutting_pattern_untabbed.eps](https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts_untabbed.eps)
+
+This has all the complete shapes with compound shapes released, making it much easier to edit.
+
+A list of edits you might consider, the offsets we have used, and other things to keep in mind (all dim's in mm. These are the dimensions in the drawing and account for kerf.  "Offset" means offset from the nominal material thickness dimension of 3mm):
+
+* If changing material thickness, you will need to change the slot dimensions:
+  * **Y-rail slot in Y7 - current offset -0.05** - this mates with X3 "the tooth", and if too tight will restrict the Y-axis, if too loose will not hold the Y-gear flush on the rack and will create backlash.  It's hard to get this part just right every time, we suggest cutting it slightly tight and then sanding down X3 to get the perfect fit.
+  * **Y-chassis wall slots in Y5 & Y1 - current offset -0.035** - a tight fit in these slots keeps the Z-stage perpendicular.
+  * **Tooth slots in X1 & X4 - current offset -0.07** - these hold onto the tooth and the Y-rail, and should be snug.  Any wiggle with be translated to the output motion.
+  * **Slots in penholder parts - current offset +0.10** - these should be loose enough to assemble without breaking the parts.
+  * **Slots in faceplate for toolhead - current offset +0.20** - loose to allow for easy attachment/detatchment of the toolhead.
+  * **All other slots have no offset.**
+* If using different sized fasteners you may need to adjust the screw holes:
+  * **Holes in all parts - current dia 2.9** - we found this to be a good size for a snug fit but still be easy to insert the screws.
+  * **Holes in Y1 & Z2 - current dia 2.75** - these are slightly smaller to allow for threading onto the screws, and can substitute for nuts, which can be useful if the material is too thick and there end up being not enough threads on the screws to fit the nuts.
+* In order to use a different servo model, you will probably need to make a few adjustments:
+  * **Keyhole shapes for Servos in X1, X4 and Y** - these hold the servos in place and should be tight.  If you adjust this, make sure you keep the axis of the servo shaft in the same point.  This is the center of the large circle of the keyhole shape.
+  * **Servo mount slots in X5A & X5B** - these do not need to be tight, but their vertical position keeps the servo shaft in the right position relative to the rack.
+  * **Servo spline**(teeth in the gear that mates with the servo) - this will be impossible to draw without trial and error. Via testing a bunch of servos we've collected a lot of spline shapes, take a look at these in the servo tester folder to see if we've got one you are looking for: [tba]().
+
+
+
