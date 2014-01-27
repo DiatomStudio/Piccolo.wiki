@@ -71,6 +71,8 @@ A list of edits you might consider, the offsets we have used, and other things t
   * **Keyhole shapes for Servos in X1, X4 and Y** - these hold the servos in place and should be tight.  If you adjust this, make sure you keep the axis of the servo shaft in the same point.  This is the center of the large circle of the keyhole shape.
   * **Servo mount slots in X5A & X5B** - these do not need to be tight, but their vertical position keeps the servo shaft in the right position relative to the rack.
   * **Servo spline**(teeth in the gear that mates with the servo) - this will be impossible to draw without trial and error. Via testing a bunch of servos we've collected a lot of spline shapes, take a look at these in the servo tester folder to see if we've got one you are looking for: [tba]().
-
+* If you are having issues with wider-than-average kerf, one of the key parts to edit would be the racks and gears. First try giving an offset to the racks, then try increasing the offset on the gears, until you get a well meshing fit.  Current offsets are:
+  * **Racks - no offset**
+  * **Gears - +0.20 offset**
 
 
