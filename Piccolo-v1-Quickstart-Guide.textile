@@ -1,6 +1,6 @@
 *Step 1 - Assemble*
 
-"Download the assembly instructions here":http://piccolo.cc/downloads/telaio_v7_Instructions.pdf
+"View the assembly instructions here":https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Assembly-Instructions
 
 Once you have assembled and checked that the X,Y & Z axes of your piccolo are sliding smoothly, plug it in by USB or with a 5V power supply and test it by pushing the “test” button.
 
