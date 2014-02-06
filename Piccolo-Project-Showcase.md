@@ -41,3 +41,4 @@ By [Bartaku](http://www.bartaku.net)
 
 ---
 
+Piccolo Tattoo Gun - http://www.flickr.com/photos/jaakk/8076120971/  By Oliver
