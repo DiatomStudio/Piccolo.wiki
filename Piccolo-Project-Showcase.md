@@ -1,3 +1,9 @@
+---
+
+Some of our favourite Piccolo projects!  Have you done something amazing with Piccolo? Submit your work to us at piccolo@diatom.cc and we'll put it up!
+
+---
+
 ### littleBits + Piccolo, Plotter and Lathe ###
 
 ![](https://lb-community.s3.amazonaws.com/uploads/image/asset/3336/large_filled_CNC_Machine.jpg)
@@ -7,6 +13,8 @@ Using littleBits as CNC inputs to drive a Piccolo and also provide a 4th, rotati
 http://littlebits.cc/projects/littlebits-piccolo-cnc-bot
 
 By [littleBits](http://littlebits.cc)
+
+---
 
 ### SHANG DA REN - Interactive Calligraphy + Dance Performance ###
 
@@ -18,6 +26,8 @@ http://honhim.com/blog/?p=1502
 
 By [honhim / Chris Cheung](http://honhim.com) 
 
+---
+
 ### Fiesta de Maguey - Nube de Oro ###
 
 ![](http://euroaxaca.org/sites/euroaxaca.org/files/imagecache/800_casestudies/posts/images/R0021104web.JPG)
@@ -28,3 +38,6 @@ http://euroaxaca.org/case-studies/fiesta-de-maguey
 http://www.bartaku.net/nube-de-oro
 
 By [Bartaku](http://www.bartaku.net)
+
+---
+
