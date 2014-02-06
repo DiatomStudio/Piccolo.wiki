@@ -12,10 +12,19 @@ By [littleBits](http://littlebits.cc)
 
 ![](http://honhim.com/blog/wp-content/uploads/2013/01/ShangDaRen_7.jpg)
 
-"Shang Da Ren is an interactive performance project combining technology, dance and Chinese calligraphy."
+"an interactive performance project combining technology, dance and Chinese calligraphy."
 
 http://honhim.com/blog/?p=1502
 
-By honhim / Chris Cheung
-http://honhim.com
-http://www.xex.hk/blog/
+By [honhim / Chris Cheung](http://honhim.com) 
+
+### Fiesta de Maguey - Nube de Oro ###
+
+![](http://euroaxaca.org/sites/euroaxaca.org/files/imagecache/800_casestudies/posts/images/R0021104web.JPG)
+
+Using Piccolo in an Agave leaf "writing" system.  Generative drawing based on hibiscus glass solar cell light sensors.
+
+http://euroaxaca.org/case-studies/fiesta-de-maguey
+http://www.bartaku.net/nube-de-oro
+
+By [Bartaku](http://www.bartaku.net)
