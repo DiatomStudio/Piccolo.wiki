@@ -1,0 +1,21 @@
+### littleBits + Piccolo, Plotter and Lathe ###
+
+![](https://lb-community.s3.amazonaws.com/uploads/image/asset/3336/large_filled_CNC_Machine.jpg)
+
+Using littleBits as CNC inputs to drive a Piccolo and also provide a 4th, rotational axis.  4 axis crayon machining!
+
+http://littlebits.cc/projects/littlebits-piccolo-cnc-bot
+
+By [littleBits](http://littlebits.cc)
+
+### SHANG DA REN - Interactive Calligraphy + Dance Performance ###
+
+![](http://honhim.com/blog/wp-content/uploads/2013/01/ShangDaRen_7.jpg)
+
+"Shang Da Ren is an interactive performance project combining technology, dance and Chinese calligraphy."
+
+http://honhim.com/blog/?p=1502
+
+By honhim / Chris Cheung
+http://honhim.com
+http://www.xex.hk/blog/
