@@ -1,3 +1,13 @@
+====================
+##Frequently asked Questions##
+
+###Can I buy a Piccolo kit?###
+
+We are not producing Piccolo kits at this stage.  However, if anybody is interested in working towards this with us, [please get in touch](mailto:piccolo@diatom.cc)!
+
+The Piccolo hardware designs are available under the [Creative Commons Attribution-NonCommercial-ShareAlike license](http://creativecommons.org/licenses/by-nc-sa/4.0/).  Anybody is welcome to produce their own batches of Piccolo kits for non-commercial purposes, such as classroom workshops.
+
+====================
 ##Piccolo Problems##
 
 ###Controllo doesn’t seem to communicate to Piccolo###
