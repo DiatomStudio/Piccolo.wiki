@@ -19,9 +19,9 @@ Tips and recommendations regarding materials, laser-cutting, and making adjustme
 
 ###[Help and FAQ](https://github.com/DiatomStudio/Piccolo/wiki/Help-and-FAQ)
 
-===
-
 ###[Project Showcase](https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Project-Showcase)
+
+###[Piccolo Toolheads](https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Toolheads)
 
 ===
 
