@@ -151,7 +151,7 @@ The push buttons are useful but optional, however using the potentiometer is hig
 - Y servo PWM signal - pin 5
 - Z servo PWM signal - pin 6
 - Potentiometer      - pin A3
-- Button 1           - pin 14 (Pro Micro) / pin 12 (Arduino UNO)
-- Button 2 (test)    - pin 15 (Pro Micro) / pin 13 (Arduino UNO)
+- Button 1           - pin 14 (Pro Micro) / pin A0 (Arduino UNO)
+- Button 2 (test)    - pin 15 (Pro Micro) / pin A1 (Arduino UNO)
 
 ![breadboard wired up](http://www.piccolo.cc/images/piccolo_v1_assembly/breadboard1.jpg)
