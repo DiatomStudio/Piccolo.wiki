@@ -19,6 +19,8 @@
 
 ###Before You Begin###
 
+**Assemble the PCB first** - If your PCB is still naked, we recommend assembling it before you start putting your Piccolo together.  Once the PCB is ready, assembling the rest of the Piccolo takes about 2 hours.
+
 **Remove any protective plastic/paper coating** - It is likely that your acrylic sheet will have a layer of protective plastic on it, so make sure you peel it off all the parts before you start assembling.  The MDF may also have been cut with a protective paper layer on one or both sides, so make sure you peel this off too.
 
 **When to use the paper spacers** - In order to get a good fit for its moving parts, Piccolo uses paper spacers to adjust its tolerances.  These are generally needed if the acrylic used is thicker or the same thickness as the MDF, if the Arcylic is thinner then the spacers may not be needed. Take note of where these are in the assembly diagrams and see if the spacers are needed by checking the tightness of any moving parts.  If you are not sure, 1 layer of spacers is generally recommended.  Multiple layers can be used if need be.
