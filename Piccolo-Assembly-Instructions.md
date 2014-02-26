@@ -117,7 +117,7 @@ If anything seems wrong with Piccolo, take a look at the [Piccolo Help]()(link t
 This version of the Piccolo PCB works like a simple "shield" for a [Sparkfun Pro Micro](https://www.sparkfun.com/products/11098) Arduino-compatible dev-board.  It provides servo headers, a simple interface and other useful IOs for Piccolo.
 ![pcb components](http://www.piccolo.cc/images/piccolo_v1_assembly/pcb_assembly1.jpg)
 
-The easiest way to attach the Pro Micro is to first solder header pins to it, then solder these to the PCB. Make sure you do not put the header pin spacers between the boards however, as the PCB needs to keep a profile under ~6mm (or 2x the thickness of your MDF parts).
+The easiest way to attach the Pro Micro is to first solder right-angle header pins to it, then solder these to the PCB and clip off the tops. If you use straight headers, make sure you do not put the header pin spacers between the boards, as the PCB needs to keep a profile under ~6mm (or 2x the thickness of your MDF parts).
 
 If you have a fine-enough tip on your soldering iron, the Pro Micro can also be directly soldered onto the PCB without using header pins.
 
