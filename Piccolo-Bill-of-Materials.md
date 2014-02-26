@@ -25,11 +25,12 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 | M3 22mm cap screws             | 4 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/2803-SSC-M3-22-A2.html) (min order 100pcs)      | 0.08 | 0.32 |
 | M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/2054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
 |  |  |  |  |  |
+| 2.5mm hex key    | 1 | for assembly |  |  |
+| 2mm hex key      | 1 | for assembly |  |  |
 | USB microB Cable | 1 |              |  |  |
 | rubber band      | 1 |              |  |  |
 | cable ties       | 2 | optional     |  |  |
-| 2.5mm hex key    | 1 | for assembly |  |  |
-| 2mm hex key      | 1 | for assembly |  |  |
+| 6.4mm sticky rubber feet  | 4 | optional, [Amazon](http://www.amazon.co.uk/Adhesive-Polyurethane-Bumper-Bumpons-Coaster/dp/B00EY6I49K/)  |  |  |
 
 ### PCB ###
 
@@ -51,11 +52,13 @@ Some PCB fab service providers and sample prices ex. shipping.
 | ---------- | --- | ----------------- | --------------- | ---------------- |
 | Pro Micro 5v              | 1 | [Sparkfun](https://www.sparkfun.com/products/11098) | 19.95 | 19.95 |
 | Thumbwheel pot 10k linear | 1 | [Sparkfun](https://www.sparkfun.com/products/11173) | 0.95 | 0.95 |
+| R/A male headers          | 1 | optional* [Digikey](http://www.digikey.com/product-detail/en/M20-9963645/952-2251-ND/3728215) | 1.07 | 1.07 |
 | R/A 2x08 female header    | 1 | [Digikey](http://www.digikey.com/product-detail/en/PPTC082LJBN-RC/S5522-ND/775980) | 1.59 | 1.59 |
 | R/A tactile switches      | 2 | [Digikey](http://www.digikey.com/product-detail/en/PTS635VL39%20LFS/CKN9099-ND/1146757) | 0.38 | 0.76 |
 | 330µF capacitors          | 3 | [Digikey](http://www.digikey.com/product-detail/en/ECE-A0JKS331/P959-ND/160539) | 0.41 | 1.23 |
 | 1x03 servo headers        | 3 | [Digikey](http://www.digikey.com/product-detail/en/PRPC003SAAN-RC/S1011EC-03-ND/2775251)  | 0.16 | 0.48 |
 | JST PH 2pos R/A connector | 1 | [Digikey](http://www.digikey.com/product-detail/en/S2B-PH-K-SLFSN/455-1719-ND/926626) | 0.16 | 0.16 |
 
+\* may be needed for assembly.  See [Piccolo PCB v0.9 Assembly](https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Assembly-Instructions#wiki-piccolo-pcb-v09-assembly)
 
 [license]: http://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png "This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
