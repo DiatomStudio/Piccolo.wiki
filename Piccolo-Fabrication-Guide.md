@@ -2,7 +2,7 @@
 
 ##Materials##
 
-We suggest using a combination of MDF or Hardboard together with Acrylic for making Piccolos.  We settled on this combination as we found MDF on Acrylic produced the least friction between moving parts.  Hardboard is similarly good, but the cut edges can be a bit more charred, and require a light sand.  If using hardboard, use dry processed board that is smooth on both sides.
+We suggest using a combination of MDF or hardboard together with acrylic for making Piccolos.  We settled on this combination as we found MDF on acrylic produced the least friction between moving parts.  Hardboard works similarly well, but the cut edges can be a bit more charred and require a light sand.  If using hardboard, use dry processed board that is smooth on both sides.
 
 A 100% wood Piccolo also works, as does a 100% acrylic one, however acrylic tends to create more friction and is more brittle, so the parts will be more suspect to breakages.  The cutting pattern is tailored to the tolerances below, so if making your piccolo entirely from acrylic, you may want to [adjust the cutting pattern](#adjusting-the-cutting-pattern).
 
