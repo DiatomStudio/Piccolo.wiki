@@ -42,7 +42,11 @@ By [Bartaku](http://www.bartaku.net)
 ---
 
 ### Piccolo Tattoo Gun ###
-http://www.flickr.com/photos/jaakk/8076120971/  By Oliver
+
+![](http://piccolo.cc/images/Olivers_Piccolo_Tattoo_Gun.jpg)
+
+Piccolo making tattoos! By Oliver, film by Jaak Kaevats
+http://www.flickr.com/photos/jaakk/8076120971/  
 
 ---
 
