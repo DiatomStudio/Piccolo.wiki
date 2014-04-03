@@ -17,7 +17,7 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 
 | Part       | #   | Sources and Notes | Cost Each (USD) | Cost Total (USD) |
 | ---------- | --- | ----------------- | --------------- | ---------------- |
-| Corona DS-929MG digital servo | 3 | [Hobby King](http://www.hobbyking.com/hobbyking/store/__10345__Corona_929MG_Metal_Gear_Servo_2_2kg_12_5g_0_10sec.html) | 5.16 | 15.48 |
+| Corona DS-929MG digital servo | 3 | [Hobby King](http://www.hobbyking.com/hobbyking/store/__16342__Corona_Digital_Servo_2_2kg_12_5g_11sec.html) | 5.16 | 15.48 |
 |  |  |  |  |  |
 | M3 10mm low profile cap screws | 8 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8723-SSCL-M3-10-A2.html) (min order 100pcs) | 0.05 | 0.40 |
 | M3 16mm low profile cap screws | 3 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8726-SSCL-M3-16-A2.html) (min order 100pcs) | 0.05 | 0.15 |
