@@ -1,9 +1,10 @@
-###Welcome to the Piccolo wiki!###
-
-===
+##Welcome to the Piccolo Wiki##
 
 ###[Assembly Instructions](https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Assembly-Instructions)
-Instructions for assembling your Piccolo v1.  PDF version available here > [tba]
+Instructions for assembling Piccolo.  PDF version available here > [tba]
+
+###[Getting Started Guide](https://github.com/DiatomStudio/Piccolo/wiki/Getting-Started)###
+How to get your piccolo up and running.  PDF version available here > [tba]
 
 ===
 
