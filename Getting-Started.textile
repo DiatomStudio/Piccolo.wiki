@@ -17,7 +17,7 @@ For this you will need the latest version of Arduino.  If you need to or would l
 *2) Libraries*
 Before you can run the Piccolo code, you will need the piccolo library for Arduino.
 
-PiccoloLib library for Arduino > "PiccoloLib_v0.1":http://piccolo.cc/downloads/PiccoloLib_v0.1.zip
+PiccoloLib library for Arduino > "PiccoloLib_current":http://piccolo.cc/downloads/PiccoloLib_current.zip
 "github.com/DiatomStudio/Piccolo/tree/master/PiccoloLib":https://github.com/DiatomStudio/Piccolo/tree/master/PiccoloLib
 
 Have a look at PiccoloLib/examples.  Upload 'USBTether' to Piccolo to use it with Controllo.  Have a look at the ‘Simple’ example for a basic overview of how the library works.
