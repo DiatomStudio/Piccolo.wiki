@@ -35,7 +35,7 @@ Controllo is a Processing sketch that provides a simple control interface for Pi
 You can download the compiled versions here >
 Mac/Windows/Linux - "Controllo_current.zip":https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Software/Controllo/Controllo_current.zip
 
-Controllo source > "Controllo src":https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Software/Controllo/
+Controllo source > "Controllo src":https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Software/Controllo/Controllo/
 
 You can now send several generative examples straight from Controllo.  You can also open your own SVG to send.
 
