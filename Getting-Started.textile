@@ -33,12 +33,9 @@ Geoometrive for Processing > "www.ricardmarxer.com/geomerative/geomerative.zip":
 Controllo is a Processing sketch that provides a simple control interface for Piccolo over serial.
 
 You can download the compiled versions here >
-Windows - "controllo13.windows32.zip":http://piccolo.cc/downloads/controllo13.windows32.zip
-Mac - "controllo13.macosx.zip":http://piccolo.cc/downloads/controllo13.macosx.zip
-Linux - "controllo13.linux64.zip":http://piccolo.cc/downloads/controllo13.linux64.zip or "controllo13.linux32.zip":http://piccolo.cc/downloads/controllo13.linux32.zip
+Mac/Windows/Linux - "Controllo_current.zip":https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Software/Controllo/Controllo_current.zip
 
-Controllo source > "controllo13.zip":http://piccolo.cc/downloads/controllo13.zip
-"github.com/DiatomStudio/Piccolo/tree/master/Controllo":https://github.com/DiatomStudio/Piccolo/tree/master/Controllo
+Controllo source > "Controllo src":https://github.com/DiatomStudio/Piccolo/raw/master/Piccolo_Software/Controllo/
 
 You can now send several generative examples straight from Controllo.  You can also open your own SVG to send.
 
