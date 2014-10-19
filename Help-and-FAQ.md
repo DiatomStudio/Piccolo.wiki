@@ -3,7 +3,9 @@
 
 ###Can I buy a Piccolo kit?###
 
-We are not producing Piccolo kits at this stage.  However, if anybody is interested in working towards this with us, [please get in touch](mailto:piccolo@diatom.cc)!
+The Piccolo project has been an ongoing open-source collaboration to design a simple and accessible CNC platform that works well as a kit, and we have been producing small batches of kits for workshops and conferences.  
+
+Our aim hasn’t been to commercialise Piccolo by selling kits but we would love to see Piccolo more readily available to anybody who wants one.  If your company is interested in producing and selling Piccolo kits to help achieve this, please feel free to [get in touch](mailto:piccolo@diatom.cc).
 
 The Piccolo hardware designs are available under the [Creative Commons Attribution-NonCommercial-ShareAlike license](http://creativecommons.org/licenses/by-nc-sa/4.0/).  Anybody is welcome to produce their own batches of Piccolo kits for non-commercial purposes, such as classroom workshops.
 
