@@ -23,7 +23,7 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 | M3 16mm low profile cap screws | 3 | [Accuscrews](http://www.accuscrews.co.uk/low-head-cap-screws/8726-SSCL-M3-16-A2.html) (min order 100pcs) | 0.05 | 0.15 |
 | M3 10mm cap screws             | 2 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/3819-SSCF-M3-10-A2.html) (min order 100pcs)      | 0.05 | 0.10 |
 | M3 22mm cap screws             | 4 | [Accuscrews](http://www.accuscrews.co.uk/cap-head-screws/2803-SSC-M3-22-A2.html) (min order 100pcs)      | 0.08 | 0.32 |
-| M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/2054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
+| M3 low profile nuts | 17 | [Accuscrews](http://www.accuscrews.co.uk/thin-hexagon-nuts/73054-HFN-M3-A2.html) (min order 100pcs)            | 0.03 | 0.51 |
 |  |  |  |  |  |
 | 2.5mm hex key    | 1 | for assembly |  |  |
 | 2mm hex key      | 1 | for assembly |  |  |
