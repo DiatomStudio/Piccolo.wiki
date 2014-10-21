@@ -1,4 +1,4 @@
-[![Piccolo v1 Parts by Material](http://www.piccolo.cc/images/piccolo_parts_colored.jpg)](http://www.piccolo.cc/images/piccolo_parts_colored.jpg)
+[![Piccolo v1 Parts by Material](http://www.piccolo.cc/images/piccolo_parts_colored_dims.jpg)](http://www.piccolo.cc/images/piccolo_parts_colored_dims.jpg)
 
 ##Materials##
 
