@@ -45,4 +45,4 @@ SVG requirements:
 
 *Step 3 - Test*
 
-If Step 2 has been performed and the USBTether Arduino sketch has been uploaded, you will be able to test that your Piccolo is functioning correctly and moving smoothly by pressing the "test" button next to Piccolo's USB port. This will cause Piccolo to draw a spiral that extends over entire draw space.
+If Step 2 has been performed and the USBTether Arduino sketch has been uploaded. You will be able to test that your Piccolo is functioning correctly and moving smoothly by holding the "test" button for 2 seconds. This will cause Piccolo to draw a spiral that extends over the entire draw space.
