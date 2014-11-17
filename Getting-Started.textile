@@ -2,7 +2,7 @@
 
 "View the assembly instructions here":https://github.com/DiatomStudio/Piccolo/wiki/Piccolo-Assembly-Instructions
 
-Once you have assembled and checked that the X,Y & Z axes of your piccolo are sliding smoothly, plug it in by USB or with a 5V power supply and test it by pushing the “test” button.
+Once you have assembled and checked that the X,Y & Z axes of your piccolo are sliding smoothly, plug it in by USB or with a 5V power supply.
 
 
 *Step 2 - Program*
@@ -42,3 +42,7 @@ You can now send several generative examples straight from Controllo.  You can a
 SVG requirements:
 * The SVG must be 300px wide and high.
 * All paths must be expanded (ie: no compound paths)
+
+*Step 3 - Test*
+
+If Step 2 has been performed and the USBTether Arduino sketch has been uploaded, you will be able to test that your Piccolo is functioning correctly and moving smoothly by pressing the "test" button next to Piccolo's USB port. This will cause Piccolo to draw a spiral that extends over entire draw space.
