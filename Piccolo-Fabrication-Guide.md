@@ -45,7 +45,7 @@ For a prettier Piccolo, we suggest putting a protective paper coating on your MD
 
 ###Tabs and Labels###
 
-All parts in the cutting pattern are tabbed into panels for each material, and the breaks in the lines are replaced with lines for etching, to help with breaking out the parts.  If using a cutting service, make sure you tell the your fabricator about the tabs, to avoid confusion.  We recommend a 50% depth etch for the tabs and labels.
+All parts in the cutting pattern are tabbed into panels for each material, and the breaks in the lines are replaced with lines for etching, to help with breaking out the parts.  If using a cutting service, make sure you tell your fabricator about the tabs, to avoid confusion.  We recommend a 50% depth etch for the tabs and labels.
 
 ##Adjusting the Cutting Pattern##
 
