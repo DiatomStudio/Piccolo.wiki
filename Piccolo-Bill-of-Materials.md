@@ -4,7 +4,7 @@
 
 There are lots of things to consider when laser cutting your Piccolo!  Please have a look at the [Piccolo Fabrication Guide](piccolo-fabrication-guide)
 
-Piccolo v1 cutting pattern: [piccolo_v1_parts.eps](../raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts.eps) ![CC-NC-SA 4.0][license]
+Piccolo v1 cutting pattern: [piccolo_v1_parts.eps](../raw/master/Piccolo_Hardware/Piccolo_v1/piccolo_v1_parts.eps) ![CC-SA 4.0][license]
 
 Some laser cutting services and sample prices ex. shipping.  If not using the Piccolo PCB, a laser-cut substitute part can be used.
 
@@ -34,7 +34,7 @@ Some laser cutting services and sample prices ex. shipping.  If not using the Pi
 
 ### PCB ###
 
-Piccolo v1 pcb gerber files: [Piccolo_pcb_v0.9.1_gerbers.zip](../raw/master/Piccolo_Hardware/Piccolo_pcb_v0.9/Piccolo_pcb_v0.9.1_gerbers.zip) ![CC-NC-SA 4.0][license]
+Piccolo v1 pcb gerber files: [Piccolo_pcb_v0.9.1_gerbers.zip](../raw/master/Piccolo_Hardware/Piccolo_pcb_v0.9/Piccolo_pcb_v0.9.1_gerbers.zip) ![CC-SA 4.0][license]
 
 1.6mm PCB, 91mm x 64mm, with internal cut-out, silk screen both sides.
 
