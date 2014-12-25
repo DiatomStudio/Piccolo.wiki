@@ -54,8 +54,9 @@
 ![step 3 - Y-stage2](http://www.piccolo.cc/images/piccolo_v1_assembly/step3.jpg)
 
 1. Insert the side walls Y4A and Y4B.
-2. Put the nuts in the t-slots in Y1.  Slide the z-stage out of the way to do this.
-3. Stack the remaining parts label side up.
+2. If you're using the v1.1 parts, insert Y8 between Y4A and Y4B. This part doesn't exist in v1.0.
+3. Put the nuts in the t-slots in Y1.  Slide the z-stage out of the way to do this.
+4. Stack the remaining parts label side up.
 
 ------------
 
