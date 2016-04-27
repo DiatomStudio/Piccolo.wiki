@@ -1,4 +1,4 @@
-- [Piccolo v1 Assembly](#piccolo-v1-assembly)
+- [Piccolo v1.1 Assembly](#piccolo-v1.1-assembly)
   - [Before You Begin](#before-you-begin)
   - [Step 1: Z-Stage](#step-1)
   - [Step 2: Y-Stage](#step-2)
@@ -13,7 +13,7 @@
 - [Wiring without the Piccolo PCB](#wiring-without-the-piccolo-pcb)
   - [Quick Pin Reference](#quick-pin-reference)
 
-#Piccolo v1 Assembly#
+#Piccolo v1.1 Assembly#
 
 ![Piccolo v1 Parts](http://farm3.staticflickr.com/2825/12051144606_031dbca09b_b.jpg)
 
@@ -42,21 +42,23 @@
 ------------
 ###Step 2###
 
-![step 2 - Y-stage1](http://www.piccolo.cc/images/piccolo_v1_assembly/step2.jpg)
+![step 2 - Y-stage1](http://www.mill.pt/piccolo/step2_v1.1.jpg)
 
-- The servo key-hole shape should make a tight fit with Y1.
-- To attach the Z-stage, rotate the gear fully anti-clockwise, then fit the Z-stage as shown.
+1. Insert Y8 into the side walls Y4A and Y4B, and put the servo into the slot in Y8.
+2. Insert the servo and side walls into Y1, then put the gear on the servo.  The servo key-hole shape should make a tight fit with Y1.
+3. Attach the Z-stage, by rotating the gear fully anti-clockwise, then fitting the Z-stage as shown.
+4. Stack the remaining parts label side up.
+
 - As in step 1, the holes in Y1 are slightly smaller, so the nuts can be optional again.  As before, depending on the material thickness the screws also may not extend far enough for the nuts.
+
+**If you do not have part Y8, then you are assembling the previous version of Piccolo (v1).**  In this case, follow step 2 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step2).
 
 ------------
 ###Step 3###
 
-![step 3 - Y-stage2](http://www.piccolo.cc/images/piccolo_v1_assembly/step3.jpg)
+![step 3 - Y-stage2](http://www.mill.pt/piccolo/step3_v1.1.jpg)
 
-1. Insert the side walls Y4A and Y4B.
-2. If you're using the v1.1 parts, insert Y8 between Y4A and Y4B. This part doesn't exist in v1.0.
-3. Put the nuts in the t-slots in Y1.  Slide the z-stage out of the way to do this.
-4. Stack the remaining parts label side up.
+**If you are assembling the previous version of Piccolo (v1)**, follow step 3 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step3).
 
 ------------
 
