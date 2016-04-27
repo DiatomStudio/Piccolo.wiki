@@ -51,14 +51,14 @@
 
 - As in step 1, the holes in Y1 are slightly smaller, so the nuts can be optional again.  As before, depending on the material thickness the screws also may not extend far enough for the nuts.
 
-**If you do not have part Y8, then you are assembling the previous version of Piccolo (v1).**  In this case, follow step 2 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step2).
+**If you do not have part Y8, then you are assembling the previous version of Piccolo (v1).**  In this case, follow step 2 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step2.jpg).
 
 ------------
 ###Step 3###
 
 ![step 3 - Y-stage2](http://www.mill.pt/piccolo/step3_v1.1.jpg)
 
-**If you are assembling the previous version of Piccolo (v1)**, follow step 3 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step3).
+- If you are assembling the previous version of Piccolo (v1), then follow step 3 [like this](http://www.piccolo.cc/images/piccolo_v1_assembly/step3.jpg).
 
 ------------
 
